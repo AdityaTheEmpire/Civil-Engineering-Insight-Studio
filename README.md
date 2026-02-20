@@ -4,7 +4,7 @@ A Streamlit application that uses Google's Gemini AI to analyze civil engineerin
 
 ## 🌐 Live Demo
 
-🔗 Demo Video: [https://drive.google.com/file/d/1yXiaPI3NcRrDJxg5Y-NFgKvLUIxFRx40/view?usp=sharing](https://drive.google.com/file/d/1CvoY4tUqxvjuFWgRchyF8DZicNLf71v8/view)
+🔗 Demo Video: [https://drive.google.com/file/d/1xG9yrDGURFdg-AorkoS7mSjwoYNghlM4/view?usp=sharing](https://drive.google.com/file/d/1xG9yrDGURFdg-AorkoS7mSjwoYNghlM4/view?usp=sharing)
 
 ## Features
 
@@ -22,7 +22,7 @@ A Streamlit application that uses Google's Gemini AI to analyze civil engineerin
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/Tagore2702/Civil-Engineering-Insight-Studio.git
+git clone https://github.com/AdityaTheEmpire/Civil-Engineering-Insight-Studio
 cd Civil-Engineering-Insight-Studio
 ```
 
